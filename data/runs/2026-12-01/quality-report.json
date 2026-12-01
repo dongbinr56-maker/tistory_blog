@@ -1,0 +1,18 @@
+{
+  "status": "BLOCKED",
+  "errors": [
+    "Gemini 초안 생성 실패: HTTP Error 402: Payment Required"
+  ],
+  "warnings": [
+    "수집 경고: 수집 실패: 요즘IT (페이지 확인 실패: https://yozm.wishket.com/magazine/feed/ (HTTP Error 405: Not Allowed))",
+    "수집 경고: 검증 제외: https://news.ycombinator.com/item?id=50698797 (페이지 확인 실패: https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/ (HTTP Error 403: Blocked))",
+    "수집 경고: 검증 제외: https://news.ycombinator.com/item?id=50704546 (페이지 확인 실패: https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/ (HTTP Error 403: Blocked))",
+    "수집 경고: 검증 제외: https://news.ycombinator.com/item?id=50701050 (페이지 확인 실패: https://techxplore.com/news/2026-11-georgia-waffle-house-cooling-energy.html (HTTP Error 403: Forbidden))"
+  ],
+  "collector_errors": [
+    "수집 실패: 요즘IT (페이지 확인 실패: https://yozm.wishket.com/magazine/feed/ (HTTP Error 405: Not Allowed))",
+    "검증 제외: https://news.ycombinator.com/item?id=50698797 (페이지 확인 실패: https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/ (HTTP Error 403: Blocked))",
+    "검증 제외: https://news.ycombinator.com/item?id=50704546 (페이지 확인 실패: https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/ (HTTP Error 403: Blocked))",
+    "검증 제외: https://news.ycombinator.com/item?id=50701050 (페이지 확인 실패: https://techxplore.com/news/2026-11-georgia-waffle-house-cooling-energy.html (HTTP Error 403: Forbidden))"
+  ]
+}
