@@ -1,12 +1,68 @@
 {
   "date": "2026-12-04",
-  "collected_at": "2026-12-03T21:16:05.565140+00:00",
+  "collected_at": "2026-12-04T10:53:09.905150+00:00",
   "selection_rule": "최근 24시간 요즘IT·GeekNews·Hacker News 기사와 최근 14일 GitHub/Hugging Face 커뮤니티 활성 프로젝트를 조합해 3건(검증된 기사가 3건 이상인 날은 4건)을 구성하며, 커뮤니티 프로젝트 1건 이상 필수. 이전 날짜에 선택한 원문·공식 프로젝트 URL은 제외",
   "history_exclusion": {
     "past_url_key_count": 549,
-    "excluded_candidate_count": 11
+    "excluded_candidate_count": 12
   },
   "candidates": [
+    {
+      "id": "geeknews-a42f8b5469041eee",
+      "source": "BeeBS",
+      "topic": "Hugging Face",
+      "title": "GeekNews BeeBS - BeeBS",
+      "url": "https://beebs.hada.io/b/geeknews",
+      "published_at": "2026-11-29T16:10:13.885000+09:00",
+      "summary": "GeekNews 사용자들의 일상을 나누는 대화 공간입니다.",
+      "listing_url": "https://news.hada.io/topic?id=38323",
+      "introduced_at": "2026-12-04T04:43:42+09:00",
+      "image_url": "https://social.hada.io/beebs/b/geeknews",
+      "official_url": "https://huggingface.co/deepseek-ai/deepseek-math-7b-rl",
+      "canonical_key": "https://huggingface.co/deepseek-ai/deepseek-math-7b-rl",
+      "verification": {
+        "article_title_verified": "GeekNews BeeBS - BeeBS",
+        "article_source_verified": "BeeBS",
+        "article_published_verified": "2026-11-29T16:10:13.885000+09:00",
+        "article_url_verified": "https://beebs.hada.io/b/geeknews",
+        "geeknews_listing_url": "https://news.hada.io/topic?id=38323",
+        "official_url": "https://huggingface.co/deepseek-ai/deepseek-math-7b-rl",
+        "project_name": "deepseek-ai/deepseek-math-7b-rl",
+        "project_owner": "deepseek-ai",
+        "project_description": "",
+        "license": "other",
+        "updated_at": "2024-03-19T03:54:22.000Z",
+        "project_kind": "huggingface"
+      }
+    },
+    {
+      "id": "geeknews-f1872c8c002e39a4",
+      "source": "BeeBS",
+      "topic": "AI 에이전트",
+      "title": "GeekNews BeeBS - BeeBS",
+      "url": "https://beebs.hada.io/b/geeknews",
+      "published_at": "2026-11-29T16:10:13.885000+09:00",
+      "summary": "GeekNews 사용자들의 일상을 나누는 대화 공간입니다.",
+      "listing_url": "https://news.hada.io/topic?id=38308",
+      "introduced_at": "2026-12-03T22:36:32+09:00",
+      "image_url": "https://social.hada.io/beebs/b/geeknews",
+      "official_url": "https://github.com/SWE-agent/mini-swe-agent",
+      "canonical_key": "https://github.com/swe-agent/mini-swe-agent",
+      "verification": {
+        "article_title_verified": "GeekNews BeeBS - BeeBS",
+        "article_source_verified": "BeeBS",
+        "article_published_verified": "2026-11-29T16:10:13.885000+09:00",
+        "article_url_verified": "https://beebs.hada.io/b/geeknews",
+        "geeknews_listing_url": "https://news.hada.io/topic?id=38308",
+        "official_url": "https://github.com/SWE-agent/mini-swe-agent",
+        "project_name": "SWE-agent/mini-swe-agent",
+        "project_owner": "SWE-agent",
+        "project_description": "The 100 line AI agent that solves GitHub issues or helps you in your command line. Radically simple, no huge configs, no giant monorepo—but scores >74% on SWE-bench verified!",
+        "license": "MIT",
+        "updated_at": "2026-12-04T10:22:03Z",
+        "project_kind": "github"
+      }
+    },
     {
       "id": "hacker-news-84b85266fc8da71f",
       "source": "openeurollm.eu",
@@ -36,24 +92,31 @@
       }
     },
     {
-      "id": "hacker-news-5bd1befd09e03063",
-      "source": "OpenAI",
-      "topic": "생성형 AI",
-      "title": "Joint statement on transition to post-quantum cryptography",
-      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
-      "published_at": "2026-10-21T00:00:00+09:00",
-      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
-      "listing_url": "https://news.ycombinator.com/item?id=50740554",
-      "introduced_at": "2026-12-03T12:58:00+09:00",
-      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/4i5JSEfHzmpKdlymmK1xpy/956a70024fcb0287d1a456f6718c8625/Post-quantum-cryptography-floral-SEO.png?w=1600&h=900&fit=fill",
-      "official_url": "",
-      "canonical_key": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "id": "hacker-news-dde71b2b998076db",
+      "source": "huggingface.co",
+      "topic": "Hugging Face",
+      "title": "Qwen/Qwen4-35B-A3B · Hugging Face",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "published_at": "2026-12-04T02:04:19+09:00",
+      "summary": "Image-Text-to-Text model with 57B parameters. Download, explore files and run it on Hugging Face.",
+      "listing_url": "https://news.ycombinator.com/item?id=50755448",
+      "introduced_at": "2026-12-04T11:12:12+09:00",
+      "image_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Qwen/Qwen4-35B-A3B.png",
+      "official_url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "canonical_key": "https://huggingface.co/qwen/qwen4-35b-a3b",
       "verification": {
-        "article_title_verified": "Joint statement on transition to post-quantum cryptography",
-        "article_source_verified": "OpenAI",
-        "article_published_verified": "2026-10-21T00:00:00+09:00",
-        "article_url_verified": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
-        "geeknews_listing_url": ""
+        "article_title_verified": "Qwen/Qwen4-35B-A3B · Hugging Face",
+        "article_source_verified": "huggingface.co",
+        "article_published_verified": "2026-12-04T02:04:19+09:00",
+        "article_url_verified": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+        "geeknews_listing_url": "",
+        "official_url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+        "project_name": "Qwen/Qwen4-35B-A3B",
+        "project_owner": "Qwen",
+        "project_description": "",
+        "license": "apache-2.0",
+        "updated_at": "2026-12-04T04:11:15.000Z",
+        "project_kind": "huggingface"
       }
     },
     {
@@ -80,35 +143,35 @@
         "project_owner": "rasbt",
         "project_description": "Implement a reasoning LLM in PyTorch from scratch, step by step",
         "license": "Apache-2.0",
-        "updated_at": "2026-12-03T19:49:03Z",
+        "updated_at": "2026-12-04T10:05:22Z",
         "project_kind": "github"
       }
     },
     {
-      "id": "hacker-news-13d96f6971fff698",
-      "source": "InfraAI & LDOS Blog",
-      "topic": "생성형 AI, AI 에이전트, 개발 도구",
-      "title": "Agent Harnesses Need Their eBPF",
-      "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
-      "published_at": "2026-12-01T15:00:00+09:00",
-      "summary": "We introduce ext, a safe, extensible, self-improving agent harness inspired by eBPF: agents write policies for their own execution, and a verifier proves each one satisfies the specified rules before it loads.",
-      "listing_url": "https://news.ycombinator.com/item?id=50740535",
-      "introduced_at": "2026-12-03T12:55:54+09:00",
-      "image_url": "",
-      "official_url": "https://github.com/anthropics/claude-code",
-      "canonical_key": "https://github.com/anthropics/claude-code",
+      "id": "hacker-news-45cc5d9e4c22381b",
+      "source": "nixos.org",
+      "topic": "오픈소스",
+      "title": "NixOS 26.11 released | Blog",
+      "url": "https://nixos.org/blog/announcements/2026/nixos-2611/",
+      "published_at": "2026-12-04T04:24:34+09:00",
+      "summary": "Nix is a tool that takes a unique approach to package management and system configuration. Learn how to make reproducible, declarative and reliable systems.",
+      "listing_url": "https://news.ycombinator.com/item?id=50751083",
+      "introduced_at": "2026-12-04T04:24:34+09:00",
+      "image_url": "https://nixos.org/blog/announcements/2026/nixos-2611/index.webp",
+      "official_url": "https://github.com/ngi-nix/summer-of-nix",
+      "canonical_key": "https://github.com/ngi-nix/summer-of-nix",
       "verification": {
-        "article_title_verified": "Agent Harnesses Need Their eBPF",
-        "article_source_verified": "InfraAI & LDOS Blog",
-        "article_published_verified": "2026-12-01T15:00:00+09:00",
-        "article_url_verified": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
+        "article_title_verified": "NixOS 26.11 released | Blog",
+        "article_source_verified": "nixos.org",
+        "article_published_verified": "2026-12-04T04:24:34+09:00",
+        "article_url_verified": "https://nixos.org/blog/announcements/2026/nixos-2611/",
         "geeknews_listing_url": "",
-        "official_url": "https://github.com/anthropics/claude-code",
-        "project_name": "anthropics/claude-code",
-        "project_owner": "anthropics",
-        "project_description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
+        "official_url": "https://github.com/ngi-nix/summer-of-nix",
+        "project_name": "ngi-nix/summer-of-nix",
+        "project_owner": "ngi-nix",
+        "project_description": "Summer of Nix is a coordinated effort to support selected free and open source software projects, by making them available on NixOS",
         "license": "",
-        "updated_at": "2026-12-03T20:56:10Z",
+        "updated_at": "2026-11-12T17:43:28Z",
         "project_kind": "github"
       }
     },
@@ -159,9 +222,9 @@
         "project_owner": "affaan-m",
         "project_description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
         "license": "MIT",
-        "updated_at": "2026-12-03T21:13:26Z",
+        "updated_at": "2026-12-04T10:52:40Z",
         "community_source": "github",
-        "github_stars": "315850",
+        "github_stars": "316210",
         "github_pushed_at": "2026-12-01T22:33:12Z"
       }
     },
@@ -171,7 +234,7 @@
       "topic": "생성형 AI, AI 에이전트, 개발 도구, GitHub 프로젝트, AI 모델링",
       "title": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
-      "published_at": "2026-12-04T06:15:29+09:00",
+      "published_at": "2026-12-04T19:51:12+09:00",
       "summary": "The agent that grows with you",
       "listing_url": "https://github.com/NousResearch/hermes-agent",
       "introduced_at": "",
@@ -184,10 +247,10 @@
         "project_owner": "NousResearch",
         "project_description": "The agent that grows with you",
         "license": "MIT",
-        "updated_at": "2026-12-03T21:14:24Z",
+        "updated_at": "2026-12-04T10:47:32Z",
         "community_source": "github",
-        "github_stars": "268059",
-        "github_pushed_at": "2026-12-03T21:15:29Z"
+        "github_stars": "268210",
+        "github_pushed_at": "2026-12-04T10:51:12Z"
       }
     },
     {
@@ -196,7 +259,7 @@
       "topic": "생성형 AI, AI 에이전트, GitHub 프로젝트, AI 모델링",
       "title": "firecrawl/firecrawl",
       "url": "https://github.com/firecrawl/firecrawl",
-      "published_at": "2026-12-04T05:34:25+09:00",
+      "published_at": "2026-12-04T17:34:47+09:00",
       "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "listing_url": "https://github.com/firecrawl/firecrawl",
       "introduced_at": "",
@@ -209,10 +272,10 @@
         "project_owner": "firecrawl",
         "project_description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
         "license": "AGPL-3.0",
-        "updated_at": "2026-12-03T21:15:17Z",
+        "updated_at": "2026-12-04T10:53:04Z",
         "community_source": "github",
-        "github_stars": "216169",
-        "github_pushed_at": "2026-12-03T20:34:25Z"
+        "github_stars": "216618",
+        "github_pushed_at": "2026-12-04T08:34:47Z"
       }
     },
     {
@@ -234,9 +297,9 @@
         "project_owner": "DietrichGebert",
         "project_description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
         "license": "MIT",
-        "updated_at": "2026-12-03T21:15:43Z",
+        "updated_at": "2026-12-04T10:52:46Z",
         "community_source": "github",
-        "github_stars": "204247",
+        "github_stars": "204543",
         "github_pushed_at": "2026-11-22T02:31:58Z"
       }
     },
@@ -246,7 +309,7 @@
       "topic": "생성형 AI, GitHub 프로젝트, AI 모델링",
       "title": "ollama/ollama",
       "url": "https://github.com/ollama/ollama",
-      "published_at": "2026-12-04T05:59:40+09:00",
+      "published_at": "2026-12-04T18:48:48+09:00",
       "summary": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
       "listing_url": "https://github.com/ollama/ollama",
       "introduced_at": "",
@@ -259,10 +322,10 @@
         "project_owner": "ollama",
         "project_description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
         "license": "MIT",
-        "updated_at": "2026-12-03T20:59:55Z",
+        "updated_at": "2026-12-04T10:48:12Z",
         "community_source": "github",
-        "github_stars": "189011",
-        "github_pushed_at": "2026-12-03T20:59:40Z"
+        "github_stars": "189074",
+        "github_pushed_at": "2026-12-04T09:48:48Z"
       }
     },
     {
@@ -271,7 +334,7 @@
       "topic": "생성형 AI, AI 에이전트, GitHub 프로젝트, AI 모델링",
       "title": "Significant-Gravitas/AutoGPT",
       "url": "https://github.com/Significant-Gravitas/AutoGPT",
-      "published_at": "2026-12-04T06:15:31+09:00",
+      "published_at": "2026-12-04T19:52:59+09:00",
       "summary": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
       "listing_url": "https://github.com/Significant-Gravitas/AutoGPT",
       "introduced_at": "",
@@ -284,10 +347,10 @@
         "project_owner": "Significant-Gravitas",
         "project_description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
         "license": "NOASSERTION",
-        "updated_at": "2026-12-03T20:47:14Z",
+        "updated_at": "2026-12-04T09:50:20Z",
         "community_source": "github",
-        "github_stars": "188270",
-        "github_pushed_at": "2026-12-03T21:15:31Z"
+        "github_stars": "188274",
+        "github_pushed_at": "2026-12-04T10:52:59Z"
       }
     },
     {
@@ -296,7 +359,7 @@
       "topic": "생성형 AI, 오픈소스, GitHub 프로젝트, AI 모델링",
       "title": "f/prompts.chat",
       "url": "https://github.com/f/prompts.chat",
-      "published_at": "2026-12-03T21:23:04+09:00",
+      "published_at": "2026-12-04T18:49:48+09:00",
       "summary": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
       "listing_url": "https://github.com/f/prompts.chat",
       "introduced_at": "",
@@ -309,10 +372,10 @@
         "project_owner": "f",
         "project_description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
         "license": "NOASSERTION",
-        "updated_at": "2026-12-03T21:11:15Z",
+        "updated_at": "2026-12-04T10:12:28Z",
         "community_source": "github",
-        "github_stars": "179197",
-        "github_pushed_at": "2026-12-03T12:23:04Z"
+        "github_stars": "179241",
+        "github_pushed_at": "2026-12-04T09:49:48Z"
       }
     },
     {
@@ -321,7 +384,7 @@
       "topic": "생성형 AI, AI 모델링, GitHub 프로젝트",
       "title": "huggingface/transformers",
       "url": "https://github.com/huggingface/transformers",
-      "published_at": "2026-12-04T06:00:58+09:00",
+      "published_at": "2026-12-04T19:51:56+09:00",
       "summary": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. ",
       "listing_url": "https://github.com/huggingface/transformers",
       "introduced_at": "",
@@ -334,10 +397,10 @@
         "project_owner": "huggingface",
         "project_description": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. ",
         "license": "Apache-2.0",
-        "updated_at": "2026-12-03T21:00:08Z",
+        "updated_at": "2026-12-04T10:29:30Z",
         "community_source": "github",
-        "github_stars": "169585",
-        "github_pushed_at": "2026-12-03T21:00:58Z"
+        "github_stars": "169619",
+        "github_pushed_at": "2026-12-04T10:51:56Z"
       }
     },
     {
@@ -346,7 +409,7 @@
       "topic": "오픈소스, Hugging Face, AI 모델링",
       "title": "Amazon-FMR/Ergo",
       "url": "https://huggingface.co/Amazon-FMR/Ergo",
-      "published_at": "2026-12-03T02:52:52+09:00",
+      "published_at": "2026-12-04T12:30:35+09:00",
       "summary": "Hugging Face에서 최근 주목받는 text-generation 모델 저장소입니다.",
       "listing_url": "https://huggingface.co/Amazon-FMR/Ergo",
       "introduced_at": "",
@@ -358,9 +421,9 @@
         "project_name": "Amazon-FMR/Ergo",
         "project_owner": "Amazon-FMR",
         "license": "",
-        "updated_at": "2026-12-03T02:52:52+09:00",
+        "updated_at": "2026-12-04T12:30:35+09:00",
         "community_source": "huggingface",
-        "huggingface_likes": "1979",
+        "huggingface_likes": "2111",
         "huggingface_downloads": "10312",
         "pipeline_tag": "text-generation"
       }
@@ -385,7 +448,7 @@
         "license": "",
         "updated_at": "2026-12-01T19:09:52+09:00",
         "community_source": "huggingface",
-        "huggingface_likes": "1569",
+        "huggingface_likes": "1690",
         "huggingface_downloads": "20060",
         "pipeline_tag": "image-text-to-text"
       }
@@ -410,8 +473,33 @@
         "license": "",
         "updated_at": "2026-12-01T07:50:10+09:00",
         "community_source": "huggingface",
-        "huggingface_likes": "4013",
+        "huggingface_likes": "4080",
         "huggingface_downloads": "300528",
+        "pipeline_tag": "image-text-to-text"
+      }
+    },
+    {
+      "id": "huggingface-community-1ceec18528e49475",
+      "source": "Hugging Face 커뮤니티",
+      "topic": "오픈소스, Hugging Face, AI 모델링",
+      "title": "unsloth/Qwen4-35B-A3B-GGUF",
+      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+      "published_at": "2026-12-04T14:25:36+09:00",
+      "summary": "Hugging Face에서 최근 주목받는 image-text-to-text 모델 저장소입니다.",
+      "listing_url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+      "introduced_at": "",
+      "image_url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF/resolve/main/thumbnail.png",
+      "official_url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+      "canonical_key": "https://huggingface.co/unsloth/qwen4-35b-a3b-gguf",
+      "verification": {
+        "project_kind": "huggingface",
+        "project_name": "unsloth/Qwen4-35B-A3B-GGUF",
+        "project_owner": "unsloth",
+        "license": "",
+        "updated_at": "2026-12-04T14:25:36+09:00",
+        "community_source": "huggingface",
+        "huggingface_likes": "800",
+        "huggingface_downloads": "0",
         "pipeline_tag": "image-text-to-text"
       }
     },
@@ -435,7 +523,7 @@
         "license": "",
         "updated_at": "2026-11-25T06:12:50+09:00",
         "community_source": "huggingface",
-        "huggingface_likes": "1160",
+        "huggingface_likes": "1192",
         "huggingface_downloads": "962541",
         "pipeline_tag": "text-generation"
       }
@@ -460,7 +548,7 @@
         "license": "",
         "updated_at": "2026-12-02T21:21:01+09:00",
         "community_source": "huggingface",
-        "huggingface_likes": "646",
+        "huggingface_likes": "679",
         "huggingface_downloads": "7870",
         "pipeline_tag": "image-to-image"
       }
@@ -485,59 +573,9 @@
         "license": "",
         "updated_at": "2026-11-26T19:57:37+09:00",
         "community_source": "huggingface",
-        "huggingface_likes": "13921",
+        "huggingface_likes": "13981",
         "huggingface_downloads": "3030400",
         "pipeline_tag": "image-to-video"
-      }
-    },
-    {
-      "id": "huggingface-community-b3f18e4fdfd29c33",
-      "source": "Hugging Face 커뮤니티",
-      "topic": "오픈소스, Hugging Face, AI 모델링",
-      "title": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
-      "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
-      "published_at": "2026-11-27T06:53:17+09:00",
-      "summary": "Hugging Face에서 최근 주목받는 text-generation 모델 저장소입니다.",
-      "listing_url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
-      "introduced_at": "",
-      "image_url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF/resolve/main/thumbnail.png",
-      "official_url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
-      "canonical_key": "https://huggingface.co/ista-daslab/inkling-2-mini-gsq-rco-gguf",
-      "verification": {
-        "project_kind": "huggingface",
-        "project_name": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
-        "project_owner": "ISTA-DASLab",
-        "license": "",
-        "updated_at": "2026-11-27T06:53:17+09:00",
-        "community_source": "huggingface",
-        "huggingface_likes": "501",
-        "huggingface_downloads": "261617",
-        "pipeline_tag": "text-generation"
-      }
-    },
-    {
-      "id": "huggingface-community-15f7ae1fa1a46572",
-      "source": "Hugging Face 커뮤니티",
-      "topic": "오픈소스, Hugging Face, AI 모델링",
-      "title": "ibm-granite/granite-docling-v2-2b",
-      "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
-      "published_at": "2026-12-01T21:52:17+09:00",
-      "summary": "Hugging Face에서 최근 주목받는 image-text-to-text 모델 저장소입니다.",
-      "listing_url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
-      "introduced_at": "",
-      "image_url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b/resolve/main/thumbnail.png",
-      "official_url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
-      "canonical_key": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
-      "verification": {
-        "project_kind": "huggingface",
-        "project_name": "ibm-granite/granite-docling-v2-2b",
-        "project_owner": "ibm-granite",
-        "license": "",
-        "updated_at": "2026-12-01T21:52:17+09:00",
-        "community_source": "huggingface",
-        "huggingface_likes": "406",
-        "huggingface_downloads": "6054",
-        "pipeline_tag": "image-text-to-text"
       }
     }
   ],
@@ -562,7 +600,7 @@
         "license": "",
         "updated_at": "2026-11-25T06:12:50+09:00",
         "community_source": "huggingface",
-        "huggingface_likes": "1160",
+        "huggingface_likes": "1192",
         "huggingface_downloads": "962541",
         "pipeline_tag": "text-generation"
       }
@@ -596,6 +634,34 @@
       }
     },
     {
+      "id": "hacker-news-dde71b2b998076db",
+      "source": "huggingface.co",
+      "topic": "Hugging Face",
+      "title": "Qwen/Qwen4-35B-A3B · Hugging Face",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "published_at": "2026-12-04T02:04:19+09:00",
+      "summary": "Image-Text-to-Text model with 57B parameters. Download, explore files and run it on Hugging Face.",
+      "listing_url": "https://news.ycombinator.com/item?id=50755448",
+      "introduced_at": "2026-12-04T11:12:12+09:00",
+      "image_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Qwen/Qwen4-35B-A3B.png",
+      "official_url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "canonical_key": "https://huggingface.co/qwen/qwen4-35b-a3b",
+      "verification": {
+        "article_title_verified": "Qwen/Qwen4-35B-A3B · Hugging Face",
+        "article_source_verified": "huggingface.co",
+        "article_published_verified": "2026-12-04T02:04:19+09:00",
+        "article_url_verified": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+        "geeknews_listing_url": "",
+        "official_url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+        "project_name": "Qwen/Qwen4-35B-A3B",
+        "project_owner": "Qwen",
+        "project_description": "",
+        "license": "apache-2.0",
+        "updated_at": "2026-12-04T04:11:15.000Z",
+        "project_kind": "huggingface"
+      }
+    },
+    {
       "id": "hacker-news-1ea9b8bcaf731591",
       "source": "Sebastian Raschka, PhD",
       "topic": "생성형 AI",
@@ -619,29 +685,8 @@
         "project_owner": "rasbt",
         "project_description": "Implement a reasoning LLM in PyTorch from scratch, step by step",
         "license": "Apache-2.0",
-        "updated_at": "2026-12-03T19:49:03Z",
+        "updated_at": "2026-12-04T10:05:22Z",
         "project_kind": "github"
-      }
-    },
-    {
-      "id": "hacker-news-5bd1befd09e03063",
-      "source": "OpenAI",
-      "topic": "생성형 AI",
-      "title": "Joint statement on transition to post-quantum cryptography",
-      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
-      "published_at": "2026-10-21T00:00:00+09:00",
-      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
-      "listing_url": "https://news.ycombinator.com/item?id=50740554",
-      "introduced_at": "2026-12-03T12:58:00+09:00",
-      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/4i5JSEfHzmpKdlymmK1xpy/956a70024fcb0287d1a456f6718c8625/Post-quantum-cryptography-floral-SEO.png?w=1600&h=900&fit=fill",
-      "official_url": "",
-      "canonical_key": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-      "verification": {
-        "article_title_verified": "Joint statement on transition to post-quantum cryptography",
-        "article_source_verified": "OpenAI",
-        "article_published_verified": "2026-10-21T00:00:00+09:00",
-        "article_url_verified": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
-        "geeknews_listing_url": ""
       }
     }
   ],
