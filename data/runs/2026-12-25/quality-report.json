@@ -1,0 +1,18 @@
+{
+  "status": "BLOCKED",
+  "errors": [
+    "Gemini 초안 생성 실패: HTTP Error 402: Payment Required"
+  ],
+  "warnings": [
+    "수집 경고: 수집 실패: 요즘IT (페이지 확인 실패: https://yozm.wishket.com/magazine/feed/ (HTTP Error 405: Not Allowed))",
+    "수집 경고: 검증 제외: https://news.ycombinator.com/item?id=51036098 (페이지 확인 실패: https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/ (HTTP Error 401: HTTP Forbidden))",
+    "수집 경고: 검증 제외: https://news.ycombinator.com/item?id=51036911 (페이지 확인 실패: https://www.reddit.com/r/codex/s/Tgrc4tzo4a (HTTP Error 403: Blocked))",
+    "수집 경고: 검증 제외: https://news.ycombinator.com/item?id=51036136 (페이지 확인 실패: https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden (HTTP Error 404: Not Found))"
+  ],
+  "collector_errors": [
+    "수집 실패: 요즘IT (페이지 확인 실패: https://yozm.wishket.com/magazine/feed/ (HTTP Error 405: Not Allowed))",
+    "검증 제외: https://news.ycombinator.com/item?id=51036098 (페이지 확인 실패: https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/ (HTTP Error 401: HTTP Forbidden))",
+    "검증 제외: https://news.ycombinator.com/item?id=51036911 (페이지 확인 실패: https://www.reddit.com/r/codex/s/Tgrc4tzo4a (HTTP Error 403: Blocked))",
+    "검증 제외: https://news.ycombinator.com/item?id=51036136 (페이지 확인 실패: https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden (HTTP Error 404: Not Found))"
+  ]
+}
