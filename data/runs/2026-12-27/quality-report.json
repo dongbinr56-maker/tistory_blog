@@ -1,0 +1,18 @@
+{
+  "status": "BLOCKED",
+  "errors": [
+    "Gemini 초안 생성 실패: HTTP Error 402: Payment Required"
+  ],
+  "warnings": [
+    "수집 경고: 수집 실패: 요즘IT (페이지 확인 실패: https://yozm.wishket.com/magazine/feed/ (HTTP Error 405: Not Allowed))",
+    "수집 경고: 검증 제외: https://news.ycombinator.com/item?id=51062162 (페이지 확인 실패: https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/ (HTTP Error 403: Blocked))",
+    "수집 경고: 검증 제외: https://news.ycombinator.com/item?id=51061657 (페이지 확인 실패: https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology (HTTP Error 403: Forbidden))",
+    "수집 경고: 검증 제외: https://news.ycombinator.com/item?id=51058031 (페이지 확인 실패: https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F (HTTP Error 403: Forbidden))"
+  ],
+  "collector_errors": [
+    "수집 실패: 요즘IT (페이지 확인 실패: https://yozm.wishket.com/magazine/feed/ (HTTP Error 405: Not Allowed))",
+    "검증 제외: https://news.ycombinator.com/item?id=51062162 (페이지 확인 실패: https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/ (HTTP Error 403: Blocked))",
+    "검증 제외: https://news.ycombinator.com/item?id=51061657 (페이지 확인 실패: https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology (HTTP Error 403: Forbidden))",
+    "검증 제외: https://news.ycombinator.com/item?id=51058031 (페이지 확인 실패: https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F (HTTP Error 403: Forbidden))"
+  ]
+}
